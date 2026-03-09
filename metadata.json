@@ -1,0 +1,8 @@
+{
+  "name": "SEO AI Tools",
+  "description": "A comprehensive SaaS platform for AI-powered SEO tools, including article generation, domain analysis, and keyword research.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
