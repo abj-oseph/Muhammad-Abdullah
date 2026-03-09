@@ -148,8 +148,8 @@ export default function Home() {
           >
             <div className="absolute inset-0 bg-indigo-600/20 blur-[120px] rounded-full -z-10"></div>
             <img 
-              src="https://picsum.photos/seed/seo-dashboard/1200/800" 
-              alt="Dashboard Preview" 
+              src="https://picsum.photos/seed/digital-analytics-dashboard/1200/800" 
+              alt="Advanced SEO Analytics Dashboard" 
               className="rounded-2xl shadow-2xl border border-zinc-200 mx-auto"
               referrerPolicy="no-referrer"
             />
@@ -214,8 +214,8 @@ export default function Home() {
           </div>
           <div className="relative">
             <img 
-              src="https://picsum.photos/seed/about-seo/800/600" 
-              alt="About SEO AI Tools" 
+              src="https://picsum.photos/seed/seo-optimization-tech/800/600" 
+              alt="AI-Driven Search Engine Optimization Technology" 
               className="rounded-2xl shadow-2xl"
               referrerPolicy="no-referrer"
             />
